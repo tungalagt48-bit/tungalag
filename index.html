@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>НББ Систем — Монголын Нягтлан Бодогчийн Платформ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav">
+  <div class="nav-inner">
+    <div class="logo">НББ <span class="logo-accent">Систем</span></div>
+    <ul class="nav-links">
+      <li><a href="#features">Боломжууд</a></li>
+      <li><a href="#calculator">Тооцоолуур</a></li>
+      <li><a href="#search">Хайлт</a></li>
+      <li><a href="#reports">Тайлан</a></li>
+    </ul>
+    <a href="#demo" class="btn-nav">Үнэгүй туршиx</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg-grid"></div>
+  <div class="container">
+    <div class="hero-badge">🇲🇳 Монголын нягтлан бодогчдод зориулсан</div>
+    <h1 class="hero-title">Нягтлан бодогчийн<br/><span class="gradient-text">бүх ажлыг автоматжуул</span></h1>
+    <p class="hero-sub">Нэхэмжлэл, татвар, тайлан, тооцоо — бүгдийг нэг дороос. AI-д суурилсан, Монголын хуулийн дагуу.</p>
+    <div class="hero-cta">
+      <a href="#demo" class="btn-primary">Үнэгүй эхлэх →</a>
+      <a href="#features" class="btn-ghost">Боломжуудыг үзэх</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><span class="stat-num">99%</span><span class="stat-label">Нарийвчлал</span></div>
+      <div class="stat-div"></div>
+      <div class="stat"><span class="stat-num">5x</span><span class="stat-label">Хурдан</span></div>
+      <div class="stat-div"></div>
+      <div class="stat"><span class="stat-num">85%</span><span class="stat-label">Цаг хэмнэлт</span></div>
+      <div class="stat-div"></div>
+      <div class="stat"><span class="stat-num">1000+</span><span class="stat-label">Байгууллага</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="features" id="features">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">БОЛОМЖУУД</div>
+      <h2>Нягтлан бодогчийн ажлыг хялбарчилна</h2>
+      <p>Монголын нягтлан бодох бүртгэлийн хуульд нийцсэн иж бүрэн систем</p>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card feature-card--large">
+        <div class="feature-icon">📄</div>
+        <h3>Нэхэмжлэл & Баримт</h3>
+        <p>Нэхэмжлэл автоматаар уншиж, бүртгэнэ. Гараар оруулах шаардлагагүй. OCR технологиор скан хийнэ.</p>
+        <ul class="feature-list">
+          <li>✓ Автомат OCR уншилт</li>
+          <li>✓ Нийлүүлэгчийн бүртгэл</li>
+          <li>✓ Давхардал шалгалт</li>
+        </ul>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🧮</div>
+        <h3>Татварын тооцоо</h3>
+        <p>НӨАТ, ААТ, НДШ автоматаар тооцоолно. Мэдүүлэг бэлтгэнэ.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">📊</div>
+        <h3>Санхүүгийн тайлан</h3>
+        <p>СТОУС стандартаар тайлан гаргана. Дарах товч дарахад бэлэн.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">💰</div>
+        <h3>Цалин тооцоо</h3>
+        <p>Ажилтны цалин, НДШ, ХАОАТ автоматаар тооцоолно.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🔍</div>
+        <h3>Дүн шинжилгээ</h3>
+        <p>Орлого, зардлын чиг хандлага. График, дүрслэл бүхий тайлан.</p>
+      </div>
+      <div class="feature-card feature-card--accent">
+        <div class="feature-icon">🤖</div>
+        <h3>AI Туслагч</h3>
+        <p>Асуулт асуу, хариулт авна. Монгол хуулийн мэдлэгтэй AI туслагч.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CALCULATOR -->
+<section class="calculator-section" id="calculator">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">ТООЦООЛУУР</div>
+      <h2>Татвар & НДШ тооцоолуур</h2>
+      <p>Монголын хуулийн дагуу шууд тооцоол</p>
+    </div>
+    <div class="calc-wrapper">
+      <div class="calc-tabs">
+        <button class="calc-tab active" onclick="switchCalc('salary')">Цалин & НДШ</button>
+        <button class="calc-tab" onclick="switchCalc('vat')">НӨАТ</button>
+        <button class="calc-tab" onclick="switchCalc('income')">ААТ</button>
+        <button class="calc-tab" onclick="switchCalc('percent')">% Тооцоолуур</button>
+      </div>
+
+      <!-- Salary Calculator -->
+      <div class="calc-panel" id="calc-salary">
+        <div class="calc-grid">
+          <div class="calc-inputs">
+            <div class="input-group">
+              <label>Нийт цалин (₮)</label>
+              <input type="number" id="gross-salary" placeholder="1,000,000" oninput="calcSalary()" />
+            </div>
+            <div class="input-group">
+              <label>НДШ хувь (ажилтан)</label>
+              <div class="rate-display">10% <span class="rate-note">(хууль тогтоосон)</span></div>
+            </div>
+            <div class="input-group">
+              <label>НДШ хувь (ажил олгогч)</label>
+              <div class="rate-display">12.5% <span class="rate-note">(хууль тогтоосон)</span></div>
+            </div>
+            <div class="input-group">
+              <label>ХАОАТ хувь</label>
+              <div class="rate-display">10% <span class="rate-note">(хувь хүний орлогын татвар)</span></div>
+            </div>
+          </div>
+          <div class="calc-results">
+            <div class="result-title">Тооцооны үр дүн</div>
+            <div class="result-item">
+              <span>Нийт цалин</span>
+              <span class="result-val" id="r-gross">₮0</span>
+            </div>
+            <div class="result-item result-item--minus">
+              <span>НДШ (ажилтан 10%)</span>
+              <span class="result-val" id="r-emp-nds">-₮0</span>
+            </div>
+            <div class="result-item result-item--minus">
+              <span>ХАОАТ (10%)</span>
+              <span class="result-val" id="r-haot">-₮0</span>
+            </div>
+            <div class="result-item result-item--total">
+              <span>Гарт авах цалин</span>
+              <span class="result-val" id="r-net">₮0</span>
+            </div>
+            <div class="result-divider"></div>
+            <div class="result-item result-item--extra">
+              <span>НДШ (ажил олгогч 12.5%)</span>
+              <span class="result-val" id="r-emp-cost">₮0</span>
+            </div>
+            <div class="result-item result-item--total">
+              <span>Нийт зардал (байгууллага)</span>
+              <span class="result-val" id="r-total-cost">₮0</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- VAT Calculator -->
+      <div class="calc-panel hidden" id="calc-vat">
+        <div class="calc-grid">
+          <div class="calc-inputs">
+            <div class="input-group">
+              <label>Дүн (₮)</label>
+              <input type="number" id="vat-amount" placeholder="1,000,000" oninput="calcVAT()" />
+            </div>
+            <div class="input-group">
+              <label>Тооцоолох төрөл</label>
+              <select id="vat-type" onchange="calcVAT()">
+                <option value="add">НӨАТ нэмэх (НӨАТ-гүй дүнгээс)</option>
+                <option value="extract">НӨАТ гаргах (НӨАТ-тай дүнгээс)</option>
+              </select>
+            </div>
+            <div class="input-group">
+              <label>НӨАТ хувь</label>
+              <div class="rate-display">10% <span class="rate-note">(Монгол улс)</span></div>
+            </div>
+          </div>
+          <div class="calc-results">
+            <div class="result-title">НӨАТ тооцоо</div>
+            <div class="result-item">
+              <span>НӨАТ-гүй дүн</span>
+              <span class="result-val" id="vat-base">₮0</span>
+            </div>
+            <div class="result-item result-item--minus">
+              <span>НӨАТ (10%)</span>
+              <span class="result-val" id="vat-tax">₮0</span>
+            </div>
+            <div class="result-item result-item--total">
+              <span>НӨАТ-тай нийт дүн</span>
+              <span class="result-val" id="vat-total">₮0</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Income Tax Calculator -->
+      <div class="calc-panel hidden" id="calc-income">
+        <div class="calc-grid">
+          <div class="calc-inputs">
+            <div class="input-group">
+              <label>Нийт орлого (₮)</label>
+              <input type="number" id="income-amount" placeholder="100,000,000" oninput="calcIncome()" />
+            </div>
+            <div class="input-group">
+              <label>Зардал (₮)</label>
+              <input type="number" id="income-expense" placeholder="60,000,000" oninput="calcIncome()" />
+            </div>
+            <div class="input-group">
+              <label>ААТ хувь</label>
+              <div class="rate-display">10% / 25% <span class="rate-note">(орлогоос хамаарна)</span></div>
+            </div>
+          </div>
+          <div class="calc-results">
+            <div class="result-title">ААТ тооцоо</div>
+            <div class="result-item">
+              <span>Нийт орлого</span>
+              <span class="result-val" id="inc-gross">₮0</span>
+            </div>
+            <div class="result-item result-item--minus">
+              <span>Зардал</span>
+              <span class="result-val" id="inc-expense">-₮0</span>
+            </div>
+            <div class="result-item">
+              <span>Татвар ногдох орлого</span>
+              <span class="result-val" id="inc-taxable">₮0</span>
+            </div>
+            <div class="result-item">
+              <span>ААТ хувь</span>
+              <span class="result-val" id="inc-rate">10%</span>
+            </div>
+            <div class="result-item result-item--total">
+              <span>Төлөх ААТ</span>
+              <span class="result-val" id="inc-tax">₮0</span>
+            </div>
+            <div class="result-item result-item--total">
+              <span>Татварын дараах ашиг</span>
+              <span class="result-val" id="inc-net">₮0</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Percent Calculator -->
+      <div class="calc-panel hidden" id="calc-percent">
+        <div class="calc-grid">
+          <div class="calc-inputs">
+            <div class="input-group">
+              <label>Үндсэн дүн (₮)</label>
+              <input type="number" id="pct-base" placeholder="1,000,000" oninput="calcPercent()" />
+            </div>
+            <div class="input-group">
+              <label>Хувь (%)</label>
+              <input type="number" id="pct-rate" placeholder="15" oninput="calcPercent()" />
+            </div>
+            <div class="input-group">
+              <label>Тооцоо</label>
+              <select id="pct-type" onchange="calcPercent()">
+                <option value="of">Дүнгийн X хувь</option>
+                <option value="add">Дүнд X хувь нэмэх</option>
+                <option value="sub">Дүнгээс X хувь хасах</option>
+                <option value="what">Дүн нь юуны хэдэн хувь вэ?</option>
+              </select>
+            </div>
+            <div class="input-group" id="pct-second-wrap" style="display:none">
+              <label>2-р дүн (₮)</label>
+              <input type="number" id="pct-second" placeholder="200,000" oninput="calcPercent()" />
+            </div>
+          </div>
+          <div class="calc-results">
+            <div class="result-title">Хувийн тооцоо</div>
+            <div class="result-item">
+              <span id="pct-label-1">Үндсэн дүн</span>
+              <span class="result-val" id="pct-r1">₮0</span>
+            </div>
+            <div class="result-item result-item--minus">
+              <span id="pct-label-2">Хувийн дүн</span>
+              <span class="result-val" id="pct-r2">₮0</span>
+            </div>
+            <div class="result-item result-item--total">
+              <span id="pct-label-3">Үр дүн</span>
+              <span class="result-val" id="pct-r3">₮0</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SEARCH -->
+<section class="search-section" id="search">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">ХАЙЛТ</div>
+      <h2>Дансны хайлт & Лавлах</h2>
+      <p>Дансны дугаар, нэр, ангиллаар хайх</p>
+    </div>
+    <div class="search-box-wrap">
+      <div class="search-box">
+        <span class="search-icon">🔍</span>
+        <input type="text" id="account-search" placeholder="Данс хайх... (жш: мөнгөн хөрөнгө, 1110, өглөг...)" oninput="searchAccounts()" />
+      </div>
+      <div class="search-filters">
+        <button class="filter-btn active" onclick="filterAccounts('all', this)">Бүгд</button>
+        <button class="filter-btn" onclick="filterAccounts('asset', this)">Хөрөнгө</button>
+        <button class="filter-btn" onclick="filterAccounts('liability', this)">Өр төлбөр</button>
+        <button class="filter-btn" onclick="filterAccounts('equity', this)">Өмч</button>
+        <button class="filter-btn" onclick="filterAccounts('income', this)">Орлого</button>
+        <button class="filter-btn" onclick="filterAccounts('expense', this)">Зардал</button>
+      </div>
+    </div>
+    <div class="account-table">
+      <div class="table-header">
+        <span>Дансны №</span>
+        <span>Нэр</span>
+        <span>Ангилал</span>
+        <span>Төрөл</span>
+      </div>
+      <div id="account-list"></div>
+    </div>
+  </div>
+</section>
+
+<!-- REPORTS -->
+<section class="reports-section" id="reports">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">ТАЙЛАН</div>
+      <h2>Санхүүгийн тайлан</h2>
+      <p>Жишээ өгөгдлөөр санхүүгийн байдлын тайлан</p>
+    </div>
+    <div class="reports-grid">
+      <div class="report-card">
+        <div class="report-header">
+          <h3>Балансын тайлан</h3>
+          <span class="report-date">2024 оны 12-р сарын 31</span>
+        </div>
+        <div class="report-section">
+          <div class="report-group-title">ХӨРӨНГӨ</div>
+          <div class="report-row"><span>Мөнгөн хөрөнгө</span><span>₮45,200,000</span></div>
+          <div class="report-row"><span>Авлага</span><span>₮12,800,000</span></div>
+          <div class="report-row"><span>Бараа материал</span><span>₮8,500,000</span></div>
+          <div class="report-row"><span>Үндсэн хөрөнгө</span><span>₮120,000,000</span></div>
+          <div class="report-row report-row--total"><span>Нийт хөрөнгө</span><span>₮186,500,000</span></div>
+        </div>
+        <div class="report-section">
+          <div class="report-group-title">ӨР ТӨЛБӨР & ӨМЧ</div>
+          <div class="report-row"><span>Өглөг</span><span>₮18,300,000</span></div>
+          <div class="report-row"><span>Зээл</span><span>₮40,000,000</span></div>
+          <div class="report-row"><span>Өөрийн хөрөнгө</span><span>₮128,200,000</span></div>
+          <div class="report-row report-row--total"><span>Нийт</span><span>₮186,500,000</span></div>
+        </div>
+      </div>
+      <div class="report-card">
+        <div class="report-header">
+          <h3>Орлого зарлагын тайлан</h3>
+          <span class="report-date">2024 он</span>
+        </div>
+        <div class="report-section">
+          <div class="report-row report-row--income"><span>Борлуулалтын орлого</span><span>₮280,000,000</span></div>
+          <div class="report-row report-row--minus"><span>Борлуулалтын өртөг</span><span>-₮168,000,000</span></div>
+          <div class="report-row report-row--sub-total"><span>Нийт ашиг</span><span>₮112,000,000</span></div>
+          <div class="report-row report-row--minus"><span>Үйл ажиллагааны зардал</span><span>-₮45,000,000</span></div>
+          <div class="report-row report-row--minus"><span>Цалин хөлс</span><span>-₮38,000,000</span></div>
+          <div class="report-row report-row--sub-total"><span>Үйл ажиллагааны ашиг</span><span>₮29,000,000</span></div>
+          <div class="report-row report-row--minus"><span>ААТ (10%)</span><span>-₮2,900,000</span></div>
+          <div class="report-row report-row--total"><span>Цэвэр ашиг</span><span>₮26,100,000</span></div>
+        </div>
+        <div class="report-bars">
+          <div class="bar-item">
+            <span>Орлого</span>
+            <div class="bar-track"><div class="bar-fill bar-fill--income" style="width:100%"></div></div>
+            <span>₮280M</span>
+          </div>
+          <div class="bar-item">
+            <span>Өртөг</span>
+            <div class="bar-track"><div class="bar-fill bar-fill--expense" style="width:60%"></div></div>
+            <span>₮168M</span>
+          </div>
+          <div class="bar-item">
+            <span>Цэвэр ашиг</span>
+            <div class="bar-track"><div class="bar-fill bar-fill--profit" style="width:9.3%"></div></div>
+            <span>₮26M</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section" id="demo">
+  <div class="container">
+    <div class="cta-box">
+      <h2>Өнөөдрөөс эхэлнэ үү</h2>
+      <p>30 хоног үнэгүй туршина уу. Кредит карт шаардахгүй.</p>
+      <div class="cta-form">
+        <input type="email" placeholder="Имэйл хаяг оруулна уу" />
+        <button class="btn-primary">Үнэгүй эхлэх →</button>
+      </div>
+      <div class="cta-trust">✓ Монголын хуульд нийцсэн &nbsp; ✓ СТОУС стандарт &nbsp; ✓ Өгөгдөл аюулгүй</div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="logo">НББ <span class="logo-accent">Систем</span></div>
+        <p>Монголын нягтлан бодогчдод зориулсан AI платформ</p>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <div class="footer-col-title">Бүтээгдэхүүн</div>
+          <a href="#">Нэхэмжлэл</a>
+          <a href="#">Татвар</a>
+          <a href="#">Тайлан</a>
+          <a href="#">Цалин</a>
+        </div>
+        <div class="footer-col">
+          <div class="footer-col-title">Компани</div>
+          <a href="#">Бидний тухай</a>
+          <a href="#">Холбоо барих</a>
+          <a href="#">Блог</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 НББ Систем. Бүх эрх хуулиар хамгаалагдсан.</span>
+      <span>Улаанбаатар, Монгол Улс</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
